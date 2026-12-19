@@ -7,6 +7,10 @@
 A high-contrast retro-futuristic mission patch for an autonomous night-shift
 AI operator: a robot owl with radar-scope eyes, crescent moon crest, orbital
 ring and sunburst, ringed by the unit name and an "AUTONOMOUS OPS" banner.
+`main.py` punches the artwork up for thumbnail viewing — contrast and
+saturation lift, deepened navy field, sharpening — and sets the patch in a
+night sky with a soft teal halo and corner star sparkles, deterministically,
+so every run emits the same picture.
 
 ## Run
 
